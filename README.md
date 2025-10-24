@@ -24,4 +24,4 @@ Several tools were especially effective in supporting secure development:
 
 These tools helped transform security concepts into practical, repeatable actions I can apply to future work.
 
-This project represents a hands-on application of secure coding principles that is thoughtful, structured, and results-driven. It demonstrates the ability to identify and mitigate risk, implement robust solutions, and communicate outcomes clearly. For future employers, it reflects not only technical skill but also the mindset and consistency needed to build reliable, production-grade software.
+This project represents a hands-on application of secure coding principles that is thoughtful, structured, and results-driven. It demonstrates the ability to identify and mitigate risk, implement robust solutions, and communicate outcomes clearly. It reflects not only technical skill but also the mindset and consistency needed to build reliable, production-grade software.
