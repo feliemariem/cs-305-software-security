@@ -2,7 +2,7 @@
 
 ## **Artifact: Artemis Financial Practices for Secure Software Report**
 
-📄 [View Software Design Document (PDF)](placeholder)
+📄 [View Secure Software Practices Report - Artemis Financial (PDF)](Artemis_Financial_Practices_for_Secure_Software_Report.pdf)
 
 This repository contains my final submission for CS-305: Software Security. The artifact is a completed Practices for Secure Software Report developed for a simulated client, Artemis Financial. This project focused on identifying software vulnerabilities, refactoring code for improved security, and applying encryption and hashing algorithms to protect client data. The report demonstrates my ability to design, implement, and document secure communication protocols while aligning with industry best practices for software development and risk mitigation.
 
